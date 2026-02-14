@@ -21,13 +21,13 @@
 ### 快速安装
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/yourusername/git-remove-contributor/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/mason0510/git-remove-contributor/main/install.sh | bash
 ```
 
 ### 手动安装
 
 ```bash
-git clone https://github.com/yourusername/git-remove-contributor.git
+git clone https://github.com/mason0510/git-remove-contributor.git
 cd git-remove-contributor
 chmod +x git-remove-contributor
 sudo mv git-remove-contributor /usr/local/bin/
